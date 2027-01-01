@@ -1,0 +1,52 @@
+---
+title: "函数"
+slug: "docs/app/api-reference/functions"
+original: "https://nextjs.org/docs/app/api-reference/functions"
+sourceHash: "56f9363387d3180bba337921a8174ecae16f7d107aedcdde8859e72ece68695c"
+---
+
+- [after](/zh-doc-nextjs/docs/app/api-reference/functions/after/)：after 函数的 API 参考。
+- [cacheLife](/zh-doc-nextjs/docs/app/api-reference/functions/cacheLife/)：了解如何使用 cacheLife 函数设置已缓存函数或组件的缓存过期时间。
+- [cacheTag](/zh-doc-nextjs/docs/app/api-reference/functions/cacheTag/)：了解如何使用 cacheTag 函数管理 Next.js 应用的缓存失效。
+- [catchError](/zh-doc-nextjs/docs/app/api-reference/functions/catchError/)：catchError 函数的 API 参考。
+- [connection](/zh-doc-nextjs/docs/app/api-reference/functions/connection/)：connection 函数的 API 参考。
+- [cookies](/zh-doc-nextjs/docs/app/api-reference/functions/cookies/)：cookies 函数的 API 参考。
+- [draftMode](/zh-doc-nextjs/docs/app/api-reference/functions/draft-mode/)：draftMode 函数的 API 参考。
+- [fetch](/zh-doc-nextjs/docs/app/api-reference/functions/fetch/)：扩展 fetch 函数的 API 参考。
+- [forbidden](/zh-doc-nextjs/docs/app/api-reference/functions/forbidden/)：forbidden 函数的 API 参考。
+- [generateImageMetadata](/zh-doc-nextjs/docs/app/api-reference/functions/generate-image-metadata/)：了解如何在单个 Metadata API 特殊文件中生成多个图像。
+- [generateMetadata](/zh-doc-nextjs/docs/app/api-reference/functions/generate-metadata/)：了解如何为 Next.js 应用添加元数据，以改善搜索引擎优化（SEO）和网页分享效果。
+- [generateSitemaps](/zh-doc-nextjs/docs/app/api-reference/functions/generate-sitemaps/)：了解如何使用 generateSitemaps 函数为应用创建多个站点地图。
+- [generateStaticParams](/zh-doc-nextjs/docs/app/api-reference/functions/generate-static-params/)：generateStaticParams 函数的 API 参考。
+- [generateViewport](/zh-doc-nextjs/docs/app/api-reference/functions/generate-viewport/)：generateViewport 函数的 API 参考。
+- [headers](/zh-doc-nextjs/docs/app/api-reference/functions/headers/)：headers 函数的 API 参考。
+- [next/experimental/image-optimizer-transform](/zh-doc-nextjs/docs/app/api-reference/functions/image-optimizer-transform/)：next/experimental/image-optimizer-transform 模块的 API 参考。这是 Next.js 图像优化背后的独立图像缩放及格式转换流水线，基于 sharp 实现。
+- [ImageResponse](/zh-doc-nextjs/docs/app/api-reference/functions/image-response/)：ImageResponse 构造函数的 API 参考。
+- [io](/zh-doc-nextjs/docs/app/api-reference/functions/io/)：io 函数的 API 参考。
+- [navigation](/zh-doc-nextjs/docs/app/api-reference/functions/navigation/)：通过 navigation 函数将运行时工作推迟到用户导航时。
+- [NextRequest](/zh-doc-nextjs/docs/app/api-reference/functions/next-request/)：NextRequest 的 API 参考。
+- [NextResponse](/zh-doc-nextjs/docs/app/api-reference/functions/next-response/)：NextResponse 的 API 参考。
+- [root-params](/zh-doc-nextjs/docs/app/api-reference/functions/next-root-params/)：next/root-params 模块的 API 参考，用于访问根级路由参数。
+- [notFound](/zh-doc-nextjs/docs/app/api-reference/functions/not-found/)：notFound 函数的 API 参考。
+- [permanentRedirect](/zh-doc-nextjs/docs/app/api-reference/functions/permanentRedirect/)：permanentRedirect 函数的 API 参考。
+- [prefetch](/zh-doc-nextjs/docs/app/api-reference/functions/prefetch/)：通过 prefetch 函数将运行时工作推迟到逐链接预取或导航时。
+- [redirect](/zh-doc-nextjs/docs/app/api-reference/functions/redirect/)：redirect 函数的 API 参考。
+- [refresh](/zh-doc-nextjs/docs/app/api-reference/functions/refresh/)：refresh 函数的 API 参考。
+- [revalidatePath](/zh-doc-nextjs/docs/app/api-reference/functions/revalidatePath/)：revalidatePath 函数的 API 参考。
+- [revalidateTag](/zh-doc-nextjs/docs/app/api-reference/functions/revalidateTag/)：revalidateTag 函数的 API 参考。
+- [unauthorized](/zh-doc-nextjs/docs/app/api-reference/functions/unauthorized/)：unauthorized 函数的 API 参考。
+- [unstable_cache](/zh-doc-nextjs/docs/app/api-reference/functions/unstable_cache/)：unstable_cache 函数的 API 参考。
+- [unstable_noStore](/zh-doc-nextjs/docs/app/api-reference/functions/unstable_noStore/)：unstable_noStore 函数的 API 参考。
+- [unstable_rethrow](/zh-doc-nextjs/docs/app/api-reference/functions/unstable_rethrow/)：unstable_rethrow 函数的 API 参考。
+- [updateTag](/zh-doc-nextjs/docs/app/api-reference/functions/updateTag/)：updateTag 函数的 API 参考。
+- [useLinkStatus](/zh-doc-nextjs/docs/app/api-reference/functions/use-link-status/)：useLinkStatus Hook 的 API 参考。
+- [useOffline](/zh-doc-nextjs/docs/app/api-reference/functions/use-offline/)：useOffline Hook 的 API 参考。
+- [useParams](/zh-doc-nextjs/docs/app/api-reference/functions/use-params/)：useParams Hook 的 API 参考。
+- [usePathname](/zh-doc-nextjs/docs/app/api-reference/functions/use-pathname/)：usePathname Hook 的 API 参考。
+- [useReportWebVitals](/zh-doc-nextjs/docs/app/api-reference/functions/use-report-web-vitals/)：使用 useReportWebVitals Hook 测量 Core Web Vitals（LCP、CLS、INP）以及 FCP 和 TTFB，并将其报告给任意分析服务供应商。
+- [useRouter](/zh-doc-nextjs/docs/app/api-reference/functions/use-router/)：useRouter Hook 的 API 参考。
+- [useSearchParams](/zh-doc-nextjs/docs/app/api-reference/functions/use-search-params/)：useSearchParams Hook 的 API 参考。
+- [useSelectedLayoutSegment](/zh-doc-nextjs/docs/app/api-reference/functions/use-selected-layout-segment/)：useSelectedLayoutSegment Hook 的 API 参考。
+- [useSelectedLayoutSegments](/zh-doc-nextjs/docs/app/api-reference/functions/use-selected-layout-segments/)：useSelectedLayoutSegments Hook 的 API 参考。
+- [useServerInsertedHTML](/zh-doc-nextjs/docs/app/api-reference/functions/use-server-inserted-html/)：useServerInsertedHTML Hook 的 API 参考。
+- [userAgent](/zh-doc-nextjs/docs/app/api-reference/functions/userAgent/)：userAgent 辅助函数扩展 Web Request API，提供额外属性和方法，用于与请求中的 user agent 对象交互。

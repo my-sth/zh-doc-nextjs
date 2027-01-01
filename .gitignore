@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.pnpm-store/
+.cache/
+examples/
+*.log
+
+# Local secrets and machine-specific files
+.env
+.env.*
+!.env.example
+.local/
+.DS_Store

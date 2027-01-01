@@ -1,0 +1,80 @@
+---
+title: "指南"
+slug: "docs/app/guides"
+original: "https://nextjs.org/docs/app/guides"
+sourceHash: "060f6e32179a5ffad68405a4163a8469b216a7227851f8c536f70fcf7c62153f"
+---
+
+通过 Next.js 实现常见开发模式及实际使用场景。
+
+- [采用局部预取](/zh-doc-nextjs/docs/app/guides/adopting-partial-prefetching/)：学习如何启用局部预取，以及 `<Link>` 的行为变化。
+- [AI 编码 Agent](/zh-doc-nextjs/docs/app/guides/ai-agents/)：了解 Next.js 如何帮助 AI 编码 Agent 使用最新框架指南、检查应用、验证变更并报告问题。
+- [AI 模型](/zh-doc-nextjs/docs/app/guides/ai-models/)：使用 AI SDK 在 Next.js 路由处理函数中构建流式 AI 接口，再接入 AI Gateway 或其他供应商进行模型测试。
+- [分析](/zh-doc-nextjs/docs/app/guides/analytics/)：使用 Next.js Speed Insights 衡量和追踪页面性能。
+- [使用缓存组件实现身份验证](/zh-doc-nextjs/docs/app/guides/authentication-with-cache-components/)：启用缓存组件时，如何读取用户会话、在不降低页面速度的情况下显示认证后的 UI，并缓存会话派生数据。
+- [身份验证](/zh-doc-nextjs/docs/app/guides/authentication/)：学习在 Next.js 应用中实现身份验证。
+- [面向前端的后端（BFF）](/zh-doc-nextjs/docs/app/guides/backend-for-frontend/)：学习将 Next.js 用作后端框架。
+- [后台任务](/zh-doc-nextjs/docs/app/guides/background-jobs/)：了解何时使用 `after` 执行尽力而为的工作，以及如何使用 Workflow SDK 实现持久的后台任务和长时间运行的任务。
+- [构建](/zh-doc-nextjs/docs/app/guides/building/)：了解运行 next build 时发生了什么，以及如何阅读构建输出。
+- [缓存（旧模型）](/zh-doc-nextjs/docs/app/guides/caching-without-cache-components/)：为未使用缓存组件的项目使用 fetch 选项、unstable_cache 和路由段配置来缓存和重新验证数据。
+- [CDN 缓存](/zh-doc-nextjs/docs/app/guides/cdn-caching/)：了解 Next.js 中 CDN 缓存的工作方式，包括当前支持的功能、缓存差异和基于路径名构建缓存键的发展方向。
+- [CI 构建缓存](/zh-doc-nextjs/docs/app/guides/ci-build-caching/)：配置 CI 来缓存 Next.js 构建。
+- [客户端数据获取](/zh-doc-nextjs/docs/app/guides/client-side-data-fetching/)：使用数据获取库在客户端组件中获取数据，可由服务端组件提供初始数据，并协调服务端和客户端的缓存。
+- [内容安全策略](/zh-doc-nextjs/docs/app/guides/content-security-policy/)：为 Next.js 应用设置内容安全策略（CSP）。
+- [CSS-in-JS](/zh-doc-nextjs/docs/app/guides/css-in-js/)：在 Next.js 中使用 CSS-in-JS 库。
+- [自定义服务器](/zh-doc-nextjs/docs/app/guides/custom-server/)：使用自定义服务器以编程方式启动 Next.js 应用。
+- [自定义 Webpack](/zh-doc-nextjs/docs/app/guides/custom-webpack/)：在 Next.js 中使用应用自行安装的 webpack，而非框架捆绑的版本。
+- [数据安全](/zh-doc-nextjs/docs/app/guides/data-security/)：了解 Next.js 的内置数据安全功能与保护应用数据的最佳实践。
+- [调试](/zh-doc-nextjs/docs/app/guides/debugging/)：使用 VS Code、Chrome DevTools 或 Firefox DevTools 调试 Next.js 应用。
+- [部署到不同平台](/zh-doc-nextjs/docs/app/guides/deploying-to-platforms/)：理解哪些 Next.js 功能依赖特定平台能力，以及如何选择适当的部署目标。
+- [DevTools](/zh-doc-nextjs/docs/app/guides/devtools/)：使用 Next.js DevTools 查看诊断信息、预览加载状态，并在开发指示器遮挡应用时移动或隐藏它。
+- [草稿模式](/zh-doc-nextjs/docs/app/guides/draft-mode/)：绕过特定请求的 Next.js 缓存，使编辑人员能够预览无头 CMS 中尚未发布的内容。
+- [环境变量](/zh-doc-nextjs/docs/app/guides/environment-variables/)：学习添加及访问 Next.js 应用的环境变量。
+- [表单](/zh-doc-nextjs/docs/app/guides/forms/)：通过 React Server Actions 在 Next.js 中创建表单。
+- [重新验证的工作原理](/zh-doc-nextjs/docs/app/guides/how-revalidation-works/)：深入了解 Next.js 如何重新验证缓存内容，包括标签系统、缓存一致性和多实例协调。
+- [使用缓存组件实现 ISR](/zh-doc-nextjs/docs/app/guides/incremental-static-regeneration-cache-components/)：对部分动态路由进行预渲染，其余路由提供 App Shell，并在首次访问后升级它们。
+- [ISR](/zh-doc-nextjs/docs/app/guides/incremental-static-regeneration/)：使用增量静态再生在运行时创建或更新静态页面。
+- [即时导航](/zh-doc-nextjs/docs/app/guides/instant-navigation/)：组织应用以预取和预渲染更多内容，实现即时页面加载和客户端导航。
+- [监测](/zh-doc-nextjs/docs/app/guides/instrumentation/)：在 Next.js 应用中使用 instrumentation，让代码在服务器启动时运行。
+- [交互式应用](/zh-doc-nextjs/docs/app/guides/interactive-apps/)：使用 Server Functions、transition、乐观 UI 和等待状态反馈构建响应灵敏的交互。
+- [国际化](/zh-doc-nextjs/docs/app/guides/internationalization/)：使用国际化路由和本地化内容支持多种语言。
+- [JSON-LD](/zh-doc-nextjs/docs/app/guides/json-ld/)：向 Next.js 应用添加 JSON-LD，向搜索引擎和 AI 描述内容。
+- [保持页面静态](/zh-doc-nextjs/docs/app/guides/keeping-pages-static/)：在应用变更时保持指定路由输出为静态。
+- [懒加载](/zh-doc-nextjs/docs/app/guides/lazy-loading/)：懒加载导入的库和 React 组件，提升应用加载性能。
+- [开发环境](/zh-doc-nextjs/docs/app/guides/local-development/)：优化 Next.js 本地开发环境。
+- [Next.js MCP Server](/zh-doc-nextjs/docs/app/guides/mcp/)：通过内置 MCP 端点让编码 Agent 访问正在运行的 Next.js 应用。
+- [MDX](/zh-doc-nextjs/docs/app/guides/mdx/)：配置 MDX 并在 Next.js 应用中使用。
+- [内存占用](/zh-doc-nextjs/docs/app/guides/memory-usage/)：优化应用在开发和生产环境中的内存使用。
+- [迁移](/zh-doc-nextjs/docs/app/guides/migrating/)：学习从流行框架迁移到 Next.js。
+- [迁移至缓存组件](/zh-doc-nextjs/docs/app/guides/migrating-to-cache-components/)：从路由段配置迁移到 Next.js 缓存组件。
+- [多租户](/zh-doc-nextjs/docs/app/guides/multi-tenant/)：使用 App Router 构建多租户应用。
+- [多区域](/zh-doc-nextjs/docs/app/guides/multi-zones/)：使用 Next.js Multi-Zones，在单个域名下部署多个 Next.js 应用以构建微前端。
+- [离线支持](/zh-doc-nextjs/docs/app/guides/offline-support/)：了解网络在 fetch 或 Server Action 执行途中断开时，Next.js 应用如何恢复，并向用户传达状态。
+- [OpenTelemetry](/zh-doc-nextjs/docs/app/guides/open-telemetry/)：使用 OpenTelemetry 对 Next.js 应用进行监测。
+- [优化预取](/zh-doc-nextjs/docs/app/guides/optimizing-prefetching/)：解析每个链接特有的 URL 数据，在 App Shell 中包含会话数据，或将耗时工作推迟到后续导航阶段。
+- [优化静态外壳](/zh-doc-nextjs/docs/app/guides/optimizing-the-static-shell/)：使用缓存组件，使布局、导航和有用的加载状态在请求时内容流式传输期间保持可用。
+- [包打包](/zh-doc-nextjs/docs/app/guides/package-bundling/)：使用 Turbopack 的 Next.js Bundle Analyzer 及 Webpack 的 `@next/bundle-analyzer` 插件分析和优化应用的服务端和客户端 bundle。
+- [PPR 平台指南](/zh-doc-nextjs/docs/app/guides/ppr-platform-guide/)：面向平台工程师实现 PPR 支持的指南，从基础源站渲染到优化 CDN 集成。
+- [预取](/zh-doc-nextjs/docs/app/guides/prefetching/)：学习如何配置 Next.js 中的预取。
+- [保留 UI 状态](/zh-doc-nextjs/docs/app/guides/preserving-ui-state/)：了解 React 的 Activity 组件如何在 Next.js 导航之间保留 UI 状态，以及如何控制重置的内容。
+- [防止闪烁](/zh-doc-nextjs/docs/app/guides/preventing-flash-before-hydration/)：避免由样式表和仅客户端状态（例如深色主题）造成的无样式内容闪烁（FOUC），并减少字体切换。
+- [生产环境](/zh-doc-nextjs/docs/app/guides/production-checklist/)：将 Next.js 应用投入生产前，确保最佳性能和用户体验的建议。
+- [PWA](/zh-doc-nextjs/docs/app/guides/progressive-web-apps/)：使用 Next.js 构建渐进式 Web 应用（PWA）。
+- [公共页面](/zh-doc-nextjs/docs/app/guides/public-static-pages/)：构建在用户间共享数据的公共“静态”页面，例如落地页、列表页（商品、博客等）、营销站点和新闻站点。
+- [重定向](/zh-doc-nextjs/docs/app/guides/redirecting/)：了解 Next.js 中处理重定向的多种方式。
+- [渲染理念](/zh-doc-nextjs/docs/app/guides/rendering-philosophy/)：理解 Next.js 如何在组件层面将静态和动态渲染视作连续谱系，以及其对部署的意义。
+- [请求洞察](/zh-doc-nextjs/docs/app/guides/request-insights/)：在开发过程中利用 Request Insights 找出服务端响应延迟的原因。
+- [Sass](/zh-doc-nextjs/docs/app/guides/sass/)：使用 Sass 设置 Next.js 应用样式。
+- [脚本](/zh-doc-nextjs/docs/app/guides/scripts/)：使用内置 Script 组件优化第三方脚本。
+- [自托管](/zh-doc-nextjs/docs/app/guides/self-hosting/)：使用 Node.js 服务器、Docker 镜像或静态 HTML 文件（静态导出）自托管 Next.js 应用。
+- [Server Actions](/zh-doc-nextjs/docs/app/guides/server-actions/)：理解 Next.js Server Actions 的工作原理，包括单次往返响应模型、顺序派发、安全性和缓存集成。
+- [服务端与客户端边界](/zh-doc-nextjs/docs/app/guides/server-and-client-boundary/)：了解 App Router 中服务端和客户端组件的运行位置及彼此的边界。
+- [SPA](/zh-doc-nextjs/docs/app/guides/single-page-applications/)：Next.js 完整支持构建单页应用（SPA）。
+- [静态导出](/zh-doc-nextjs/docs/app/guides/static-exports/)：Next.js 允许从静态站点或单页应用起步，之后按需升级以使用需要服务器的功能。
+- [流式传输](/zh-doc-nextjs/docs/app/guides/streaming/)：了解 Next.js 中流式传输的工作方式，以及如何在数据可用时渐进式渲染 UI。
+- [Tailwind CSS v3](/zh-doc-nextjs/docs/app/guides/tailwind-v3-css/)：使用 Tailwind CSS v3 设置 Next.js 应用样式，以获得更广泛的浏览器支持。
+- [测试](/zh-doc-nextjs/docs/app/guides/testing/)：为 Next.js 配置 Cypress、Playwright、Vitest 和 Jest 四种常用测试工具。
+- [第三方库](/zh-doc-nextjs/docs/app/guides/third-party-libraries/)：使用 `@next/third-parties` 包优化应用中的第三方库性能。
+- [升级](/zh-doc-nextjs/docs/app/guides/upgrading/)：学习如何升级到最新 Next.js 版本。
+- [视频](/zh-doc-nextjs/docs/app/guides/videos/)：优化 Next.js 应用中视频的建议和最佳实践。
+- [视图过渡](/zh-doc-nextjs/docs/app/guides/view-transitions/)：利用视图过渡，在 Next.js 应用中通过导航、加载和内容变更传达含义。

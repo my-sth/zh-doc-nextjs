@@ -1,0 +1,4 @@
+Next.js documentation by Vercel, Inc. and contributors.
+Source: https://github.com/vercel/next.js/tree/975316f40fa35190800c810527eeeeba42f09310/docs
+MIT license (see LICENSE.txt).
+Independent, unofficial Simplified Chinese translation and static-reader adaptation. Original attribution and MIT license retained.
